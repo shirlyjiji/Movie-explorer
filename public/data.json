@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "title": "Inception",
+        "release_date": "2010-07-16",
+        "genre": [
+            "Action",
+            "Sci-Fi",
+            "Thriller"
+        ],
+        "poster_path": "movie.png",
+        "overview": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+        "rating": 8.8
+    },
+    {
+        "id": 2,
+        "title": "The Dark Knight",
+        "release_date": "2008-07-18",
+        "genre": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "poster_path": "movie.png",
+        "overview": "Batman must accept one of the greatest psychological and physical tests when the menace known as the Joker emerges from his mysterious past.",
+        "rating": 9.0
+    },
+    {
+        "id": 3,
+        "title": "Interstellar",
+        "release_date": "2014-11-07",
+        "genre": [
+            "Adventure",
+            "Drama",
+            "Sci-Fi"
+        ],
+        "poster_path": "movie.png",
+        "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+        "rating": 8.6
+    },
+    {
+        "id": 4,
+        "title": "The Matrix",
+        "release_date": "1999-03-31",
+        "genre": [
+            "Action",
+            "Sci-Fi"
+        ],
+        "poster_path": "movie.png",
+        "overview": "A computer hacker learns about the true nature of reality and his role in the war against its controllers.",
+        "rating": 8.7
+    },
+    {
+        "id": 5,
+        "title": "Avatar",
+        "release_date": "2009-12-18",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+        ],
+        "poster_path": "movie.png",
+        "overview": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following orders and protecting the world.",
+        "rating": 7.9
+    }
+]
